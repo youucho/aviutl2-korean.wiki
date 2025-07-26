@@ -1,1 +1,1 @@
-Welcome to the aviult2-korean wiki!
+한국어 언어파일 + 일부 스크립트 파일 및 번역본: [[https://github.com/EX3exp/Aviutl2-Korean-Support]]
