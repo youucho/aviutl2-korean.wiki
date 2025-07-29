@@ -1,6 +1,7 @@
 aviutl2.exe와 함께 있는 lua.txt의 번역본입니다. 파일의 가장 하단의 Lua 및 LuaJIT의 라이센스 내용은 생략했습니다.\
 DeepL을 통해 번역했습니다.
 
+```
 - Lua 스크립트에 대해 -
 
         스크립트 제어, 스크립트 파일(*.anm2,*.obj2,*.cam2,*.scn2,*.tra2),
@@ -814,3 +815,4 @@ DeepL을 통해 번역했습니다.
                 }
                 ]]
                 obj.pixelshader(“psmain”,‘object’,nil,{bright/100},“add”)
+```
