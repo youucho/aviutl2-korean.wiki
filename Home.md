@@ -9,6 +9,8 @@
 
 beta4 건들다가 알게 된 사실: 타임라인에서 alt키로 마우스 휠의 기능을 토글할 수 있다. (왜 필요한건진 모르겠음)
 
+https://avilityyy.blogspot.com/2025/08/telopBase.html
+
 ## 추가해야될거
 https://nitter.privacyredirect.com/CatWithNeko/status/1944653841984823638#m
 효과가 많음
